@@ -419,6 +419,8 @@ A curated list of podcasts we like to listen to.
 * [RadioPublic](https://radiopublic.com/)
 * [Podcast Addict](https://podcastaddict.com/app) - Android Podcast player
 * [The Podcast App](https://thepodcastapp.dev) - Free, ad-free podcast player for iOS and Android with AI cross-episode search
+* [Mentioned in Podcasts](https://mentionedinpodcasts.com/) - Web platform indexing 28,900+ books discussed across 146+ podcasts with verbatim quotes, speaker attribution, and cued audio clips.
+
 
 ### More
 
